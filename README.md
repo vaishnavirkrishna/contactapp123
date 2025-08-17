@@ -1,16 +1,26 @@
-# phonebook
+# Phone Book App with Flutter and Supabase
 
-A new Flutter project.
+A responsive phone book application with authentication, CRUD operations, search, and dark mode support.
 
-## Getting Started
+## Features
 
-This project is a starting point for a Flutter application.
+- User authentication (login/register)
+- Create, read, update, and delete contacts
+- Mark contacts as favorites
+- Search contacts by name or phone number
+- Dark/light mode toggle
+- Responsive UI with loading states
+- Clean architecture with Provider state management
 
-A few resources to get you started if this is your first Flutter project:
+## Screenshots
 
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
+![Login Screen](screenshots/login.png)
+![Contact List](screenshots/list.png)
+![Contact Detail](screenshots/detail.png)
+![Dark Mode](screenshots/dark.png)
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+## Setup Instructions
+
+1. Clone the repository
+2. Create a new Supabase project and set up the database as described above
+3. Add  Supabase URL and anon key to `main.dart`
